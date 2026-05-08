@@ -1,0 +1,31 @@
+const String icMenu = "asset/images/menu.svg";
+const String icArrowLeft = "asset/images/arrow_left.svg";
+const String icNotification = "asset/images/notification.svg";
+const String icSearch = "asset/images/search.svg";
+const String imgShop = "asset/images/shop.png";
+const String imgHome = "asset/images/home.svg";
+const String imgAccessories = "asset/images/ic_accessories.svg";
+const String imgMobile = "asset/images/ic_phone.svg";
+const String icServices = "asset/images/ic_services.svg";
+const String imgOffers = "asset/images/offers.svg";
+const String icShop = "asset/images/ic_shop.svg";
+const String icInquiry = "asset/images/ic_inquiry.svg";
+const String icPrivacy = "asset/images/ic_privacy.svg";
+const String imgLogout = "asset/images/logout.svg";
+const String imgAboutUs = "asset/images/ic_about_us.svg";
+const String arrowCrossUp = "asset/images/arrow_cross_up.svg";
+const String icEdit = "asset/images/edit.svg";
+const String icCamera = "asset/images/camera.svg";
+const String icPhone = "asset/images/phone.svg";
+const String icEmail = "asset/images/email.svg";
+const String icAccessories = "asset/images/accessories.jpg";
+const String imgServices = "asset/images/serices.jpg";
+const String icCalling = "asset/images/calling.svg";
+const String icMessage = "asset/images/message.svg";
+const String icLocationPin = "asset/images/location_pin.svg";
+const String icWebsite = "asset/images/website.svg";
+const String icShare = "asset/images/share.svg";
+const String icDiscount = "asset/images/discount_white.svg";
+const String icUser = "asset/images/ic_user.png";
+
+
